@@ -19,11 +19,11 @@
 </details>
 
 ## Constraints Violations
-Count of feasible solutions: 0                   
-Count of solutions: 100                          
-Count of single variable assignment violations: 0
-Count of rows constraint violations: 2593        
-Count of columns constraint violations: 2779  
+- Count of feasible solutions: 0                   
+- Count of solutions: 100                          
+- Count of single variable assignment violations: 0
+- Count of rows constraint violations: 2593        
+- Count of columns constraint violations: 2779  
 
 # CNN
 ## Loss
@@ -47,8 +47,8 @@ Count of columns constraint violations: 2779
 </details>
 
 ## Constraints Violations
-Count of feasible solutions: 0
-Count of solutions: 100
-Count of single variable assignment violations: 0
-Count of rows constraint violations: 2809
-Count of columns constraint violations: 2802
+- Count of feasible solutions: 0
+- Count of solutions: 100
+- Count of single variable assignment violations: 0
+- Count of rows constraint violations: 2809
+- Count of columns constraint violations: 2802
