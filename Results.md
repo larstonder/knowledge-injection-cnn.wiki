@@ -1,3 +1,24 @@
+# Results 
+## Training Configurations: 
+<html>
+<body>
+<!--StartFragment-->
+
+dim | num-epochs | max-size | batch-size | num-sol | validation-size | patience
+-- | -- | -- | -- | -- | -- | --
+7 | 200 | 10000 | 2048 | 10k | 5000 | 5
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Results
+![image](https://user-images.githubusercontent.com/35424810/231727583-c23aa8da-7f3a-4cb7-a6e0-68470b65adf1.png)
+![image](https://user-images.githubusercontent.com/35424810/231727668-9a4d849c-e651-482e-802f-29f7f46f25c9.png)
+![image](https://user-images.githubusercontent.com/35424810/231723372-1fc09dc6-99ba-428e-84ed-9caefdd671e7.png)
+
+We notice from the loss curves that the CNN initially learns faster than the FNN, but is pruned after 100 epochs. The configured patience is 5. The FNN, however, achieves a better loss value and is pruned just before reaching 200 epochs. The CNN seems to converge somewhat faster than the FNN does. 
+
 # FNN
 ## Loss
 ![loss](https://user-images.githubusercontent.com/35424810/231719096-edc5ae2c-437f-4d2c-80a8-7a9b1195d65b.png)
